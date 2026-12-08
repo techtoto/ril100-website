@@ -664,7 +664,6 @@ DE30021,AOES,Oerel Süd,Oerel Süd,NE-Hp Anst,Betrieb,20090401
 DE18213,AOF,Otterndorf,Otterndorf,Hp,Betrieb,20081214
 DE14470,AOH,Hamburg-Othmarschen,Othmarschen,Bf,Betrieb,20201001
 DE14408,AOHA,Hamburg Oberhafen,Oberhafen,Abzw,Betrieb,20200401
-DE25755,AOK,Bad Oldesloe Kneeden,Oldesloe Kneeden,Üst,Studie,20261022
 DE18114,AOL,Oldenburg (Holst),Oldenburg(Holst),Bf,Betrieb,20200401
 DE18115,AOL A,Oldenburg (Holst) Gbf,Oldenburg(H) Gbf,Bft,Betrieb,20081214
 ,AOL H,Heiligenhafen Wilhelmsplatz,Heiligenh Wilhpl,Bush,,20240314
@@ -715,7 +714,6 @@ DE60913,AQB,Quickborn,Quickborn,NE-Bf,Betrieb,20081214
 DE60914,AQBD,Quickborn Süd,Quickborn Süd,NE-Bft,Betrieb,20120701
 DE60915,AQBS,Norderstedt Quickborner Straße,Quickborner Str,NE-Hp,Betrieb,20221201
 DE14443,AQE,Hamburg-Eidelstedt HH/SH,Eidelstedt HH/SH,LGr,Betrieb,20200401
-DE14387,AQEG,Hamburg Elbgaustraße HH/SH,Hmb Elbgstr LGr,LGr,Betrieb,20201001
 DE14387,AQEG,Hamburg Elbgaustraße HH/SH,Hmb Elbgstr LGr,LGr,Betrieb,20261101
 DE14937,AQHI,Hittfeld NI/HH,Hittfeld NI/HH,LGr,Betrieb,20200401
 DE16116,AQLA,Lauenburg (Elbe) SH/NI,Lauenburg NI/SH,LGr,Betrieb,20081214
@@ -725,7 +723,6 @@ DE16897,AQMD,Meckelfeld NI/HH,Meckelfeld NI/HH,LGr,Betrieb,20200401
 DE17477,AQNW,Neu Wulmstorf NI/HH,Neu Wulmst HH/NI,LGr,Betrieb,20200401
 DE18754,AQRB,Reinbek SH/HH 6100,Reinbek 6100,LGr,Betrieb,20200401
 DE18753,AQRBK,Reinbek SH/HH 1244,Reinbek 1244,LGr,Betrieb,20201001
-DE14475,AQRI,Hamburg-Rissen HH/SH,Hmb-Rissen LGr,LGr,Betrieb,20201001
 DE14475,AQRI,Hamburg-Rissen HH/SH,Hmb-Rissen LGr,LGr,Betrieb,20261101
 DE19202,AQSA,Sagehorn NI/HB 2200,Sagehorn 2200,LGr,Betrieb,20200401
 DE19201,AQSAG,Sagehorn NI/HB 1404,Sagehorn 1404,LGr,Betrieb,20200401
@@ -738,7 +735,6 @@ DE14473,ARALB,Hamburg-Rahlstedt Bbf,Hmb-Rahl Bbf,Bft,Betrieb,20081214
 DE21751,ARAS,Hamburg-Rahlstedt               (S-Bahn),Rahlstedt,Bf,Planung,20201001
 DE18656,ARAT,Ratekau,Ratekau,Bf,Betrieb,20200401
 DE24959,ARAX,Hamburg-Rahlstedt ESTW-UZ,Hmb-Rahlst ESTW,BZ,Planung,20200401
-DE18752,ARBK,Reinbek,Reinbek,Hp,Betrieb,20201001
 DE18752,ARBK,Reinbek,Reinbek,Hp,Betrieb,20261101
 DE18755,ARD,Reinfeld (Holst),Reinfeld (Holst),Bf,Betrieb,20200401
 DE18760,ARE,Reinsbüttel,Reinsbüttel,Hp,Betrieb,20081214
@@ -1272,14 +1268,16 @@ DE26095,BFP H,Frankfurt (Oder) Posener Hof,Frankfurt (O) PH,Bft,Planung,20261101
 DE26095,BFP H,Frankfurt (Oder) Posener Hof,Frankfurt (O) PH,Bft,Betrieb,20290915
 DE26094,BFP K,Frankfurt (Oder) KV-Terminal,Frankfurt (O) K,Bft,Planung,20261101
 DE26094,BFP K,Frankfurt (Oder) KV-Terminal,Frankfurt (O) K,Bft,Betrieb,20290915
-DE26092,BFP O,Frankfurt (Oder) Ostbahnhof,Frankfurt (O) O,Bft,Planung,20261101
-DE26092,BFP O,Frankfurt (Oder) Ostbahnhof,Frankfurt (O) O,Bft,Betrieb,20290915
+DE26104,BFP O,Frankfurt (Oder) Ostbahnhof,Frankfurt (O) O,Bft,Planung,20261101
+DE26104,BFP O,Frankfurt (Oder) Ostbahnhof,Frankfurt (O) O,Bft,Betrieb,20290915
 DE26097,BFP P,Frankfurt (Oder) Pbf,Frankfurt (O) P,Bft,Planung,20261101
 DE26097,BFP P,Frankfurt (Oder) Pbf,Frankfurt (O) P,Bft,Betrieb,20290915
 DE26096,BFP S,Frankfurt (Oder) Schiebebühne,Frankfurt (O) S,Bft,Planung,20261101
 DE26096,BFP S,Frankfurt (Oder) Schiebebühne,Frankfurt (O) S,Bft,Betrieb,20290915
 DE13309,BFPN,Frankfurt (Oder)-Neuberesinchen,Fko-Neuberesin,Hp,Betrieb,20201001
 ,BFPQ,Frankfurt (Oder) Steuerzentrale,Frankfurt/O DSZ,DSZ,Planung,20260614
+DE26101,BFPX,Frankfurt (Oder) ESTW-Z,Frankfurt O ESTW,BZ,Planung,20261201
+DE26101,BFPX,Frankfurt (Oder) ESTW-Z,Frankfurt O ESTW,BZ,Betrieb,20290915
 DE13365,BFR,Frauenhain,Frauenhain,Bf,Betrieb,20200401
 DE13372,BFRD,Fredersdorf (b Berlin),Fredersdorf(Bln),Bf,Betrieb,20201001
 DE13312,BFRG,Frankfurt (Oder)-Rosengarten Gbf,Fko-Roseng Gbf,Bf,a.B.,20201001
@@ -1371,6 +1369,8 @@ DE14164,BGUB,Guben Betriebshaltepunkt,Guben Betriebshp,Hp,a.B.,20200401
 DE14133,BGUE,Grüna-Kloster Zinna,Grüna-Klost Zin,Hp,a.B.,20201001
 DE14167,BGUN,Guben Nord,Guben Nord,Üst,a.B.,20200401
 DE14168,BGUS,Guben Süd,Guben Süd,Bf,Betrieb,20200401
+DE26102,BGUX,Guben ESTW-Z,Guben ESTW,BZ,Planung,20261201
+DE26102,BGUX,Guben ESTW-Z,Guben ESTW,BZ,Betrieb,20271126
 DE13887,BGW,Grabkow,Grabkow,Bf,a.B.,20200401
 DE11016,BGWD,Berlin-Grunewald                  S-Bahn,Grunewald S-B,Bf,Betrieb,20201001
 DE13830,BGZ,Golzow (Oderbruch),Golzow (Oderbr),Hp,Betrieb,20201001
@@ -2130,6 +2130,7 @@ DE61263,BWUN,Wustermark Nord (GVZ),Wustermark Nord,NE-Bf,Betrieb,20090301
 DE61771,BWUNU,Wustermark Nord Ubf,Wustermark N Ubf,NE-Bft,Betrieb,20130904
 DE21407,BWUR,Wustermark Rbf,Wustermark Rbf,Bf,Betrieb,20201001
 ,BWUR1,Wustermark Rbf                      (Bh),Wustermark,CEst,Betrieb,20160401
+,BWUR1,Wustermark Rbf                      (Bh),Wustermark,CAstP,Betrieb,20270101
 DE61770,BWURE,Wustermark Rbf Einfahrgruppe,Wustermark Einfg,NE-Bft,Betrieb,20090301
 DE21409,BWURO,Wustermark Rbf Wot,Wustermark Wot,Bft,Betrieb,20201001
 DE61987,BWURW,Wustermark Rbf West,Wustermark Rbf W,NE-Bft,Betrieb,20161211
@@ -2230,7 +2231,6 @@ DE61608,DBEA,Berbisdorf Anbau,Berbisdorf Anbau,NE-Hp,Betrieb,20081214
 DE11566,DBEH,Brand-Erbisdorf Hp,Brand-Erbisdf Hp,vp-Hp,a.B.,20200401
 DE10429,DBEL,Bad Elster,Bad Elster,Hp,Betrieb,20081214
 DE61607,DBER,Berbisdorf,Berbisdorf,NE-Hp,Betrieb,20081214
-DE10732,DBEW,Beerwalde (Kr Schmölln),Beerwalde KrSchm,vp-Bf,Betrieb,20200401
 DE10732,DBEW,Beerwalde (Kr Schmölln),Beerwalde KrSchm,NE-Bf,stillg.,20261101
 DE11181,DBF,Berthelsdorf (Erzgeb),Berthelsdorf (E),vp-Bf,Betrieb,20200401
 DE61335,DBFL,Lichtenhain Beuthenfall,Beuthenfall,NE-Hp,Betrieb,20000412
@@ -2370,7 +2370,7 @@ DE11931,DCSG,Chemnitz Süd DB-Grenze,Chemnitz S DB-Gr,Gp,Betrieb,20250906
 DE11956,DCSI,Chemnitz-Siegmar,Chemnitz-Siegmar,Bf,Betrieb,20200401
 DE11928,DCSR,Chemnitz Sekundärrohstoffhandel GmbH,Sekundärrohst,Anst,stillg.,20260901
 DE11929,DCST,Chemnitz Stadtpark,Chemn Stadtpark,vp-Hp,a.B.,20200401
-DE25143,DCSX,Chemnitz Süd ESTW-Z,Chemnitz S ESTW,BZ,Planung,20210101
+DE25143,DCSX,Chemnitz Süd ESTW-Z,Chemnitz S ESTW,BZ,Planung,20261111
 DE12459,DCT,Dresden-Cotta                     (Bstg),Dre-Cotta Bstg,Bft,Betrieb,20200401
 DE12460,DCTA,Dresden-Cotta Bft,Dre-Cotta Bft,Bft,Betrieb,20200401
 DE12015,DCU,Crimmitschau,Crimmitschau,Hp Üst,Betrieb,20200401
@@ -4819,7 +4819,6 @@ DE13229,FFH,Flörsheim (Main),Flörsheim (Main),Bf,Betrieb,20260801
 ,FFH N,Flörsheim(Main) Nordseite,Flörsheim(M)Nord,Bush,,20230402
 DE13162,FFHL,Fehl-Ritzhausen,Fehl-Ritzhausen,Bf,stillg.,20260901
 DE13299,FFHM,Frankfurt (Main)-Fechenheim,Ff-Fechenheim,Bf,Planung,20201001
-DE25421,FFHX,Flörsheim (Main) ESTW-Z,Flörsheim ESTW,BZ,Planung,20230301
 DE25421,FFHX,Flörsheim (Main) ESTW-Z,Flörsheim ESTW,BZ,Betrieb,20261120
 DE13189,FFI,Filsen,Filsen,Hp,Betrieb,20200401
 DE13328,FFK,Frankfurter Kreuz,Frankfurter Krz,Üst,Betrieb,20200401
@@ -5218,14 +5217,12 @@ DE15436,FKOA,Kassel-Oberzwehren                (Abzw),Kassel-Oberzw  A,Abzw,Betr
 DE15810,FKOB,Korbach Hbf,Korbach Hbf,Bf,Betrieb,20250901
 ,FKOBA,Korbach Arolser Landstraße,Korb Arols Lands,Bush,,20230421
 ,FKOBB,Korbach Hauptbahnhof(Bus),Korbach Hbf Bus,Bush,,20230421
-DE15811,FKOBI,Korbach Industriestammgleis,Korbach Ind-Stgl,Awanst,Betrieb,20101212
 DE15811,FKOBI,Korbach Industriestammgleis,Korbach Ind-Stgl,Awanst,stillg.,20261101
 DE24876,FKOBR,Korbach Rangierbereich Werkstatt,Korbach Werkst,Bft,Betrieb,20250401
 DE60761,FKOE,Königstein (Taunus),Königstein (Ts),NE-Bf,Betrieb,20081214
 DE13280,FKON,Frankfurt (Main) Konstablerwache,Ffm Konstablerw,Bft,Betrieb,20200401
 DE15836,FKOO,Kostheim Ost,Kostheim Ost,Abzw,Betrieb,20200401
 DE15835,FKOS,Kostheim,Kostheim,Abzw,Betrieb,20200401
-DE25434,FKOSX,Kostheim ESTW-Z,Kostheim ESTW,BZ,Planung,20230401
 DE25434,FKOSX,Kostheim ESTW-Z,Kostheim ESTW,BZ,Betrieb,20261120
 DE15817,FKOT,Körle Ost,Körle Ost,Bf,Betrieb,20200401
 DE15435,FKOZ,Kassel-Oberzwehren,Ksl-Oberzwehren,Hp,Betrieb,20200401
@@ -5697,8 +5694,10 @@ DE19962,FSHM,Steinheim (Main),Steinheim/Main,Hp,Betrieb,20201001
 DE19965,FSHZ,Steinholz,Steinholz,Awanst,stillg.,20260901
 DE19770,FSI,Sinn,Sinn,Bf,Betrieb,20201001
 DE13354,FSIN,Frankfurt-Sindlingen Westbahnsteig,F-Sindl Westbstg,Hp,Betrieb,20200401
+DE13354,FSIN,Frankfurt-Sindlingen,F-Sindlingen,Hp,Betrieb,20271212
 ,FSINB,Frankfurt Sindlingen IndP Höchst Tor W,Ffm IndP Hö TorW,Bush,,20220513
 DE13353,FSINO,Frankfurt-Sindlingen Ostbahnsteig,F-Sindl Ostbstg,Hp,Betrieb,20200401
+DE13353,FSINO,Frankfurt-Sindlingen Ostbahnsteig,F-Sindl Ostbstg,Hp,a.B.,20271212
 DE60962,FSK,Schöllkrippen,Schöllkrippen,NE-Bf,Betrieb,20081214
 DE60957,FSKD,Schenklengsfeld,Schenklengsfeld,NE-Bf,a.B.,20090124
 DE60958,FSKZ,Schenksolz,Schenksolz,NE-Bf,a.B.,20090124
@@ -6140,7 +6139,6 @@ DE11662,HBMG,Bremen-St Magnus,Bremen-St Magnus,Hp,Betrieb,20200401
 DE10768,HBML,Bennemühlen,Bennemühlen,Bf,Betrieb,20200401
 DE60546,HBMN,Borkum (Nordseebad),Borkum (Nordsee),NE-Bf,Betrieb,20090301
 DE61386,HBMNF,Borkum Flughafen,Borkum Flughafen,NE-Tpp,Betrieb,20160301
-DE25801,HBMO,Eschede Breites Moor,Breites Moor,Üst,Betrieb,20260101
 DE25801,HBMO,Eschede Breites Moor,Breites Moor,Üst,Planung,20261101
 DE61256,HBMR,Borkum Reede,Borkum Reede,NE-Bf,Betrieb,20090301
 ,HBMRS,Borkum                          (Schiff),Borkum         S,Slst,Betrieb,19990101
@@ -6292,7 +6290,6 @@ DE12126,HD  F,Delmenhorst Df,Delmenhorst Df,Bft,stillg.,20290101
 DE25611,HD  G,Delmenhorst Gbf,Delmenhorst Gbf,Bft,Planung,20240601
 DE25004,HDA,Deensen-Arholzen,Deensen-Arholzen,vp-Bf,stillg.,20251001
 DE60582,HDAG,Dahlinghausen,Dahlinghausen,NE-Hp,Betrieb,20081214
-DE25802,HDAL,Dalle,Dalle,Üst,Betrieb,20260101
 DE25802,HDAL,Dalle,Dalle,Üst,Planung,20261101
 DE60583,HDAS,Dassel,Dassel,NE-Bf,stillg.,20250201
 DE12149,HDBG,Derneburg (Han),Derneburg (Han),Hp Awanst,Betrieb,20201001
@@ -7038,7 +7035,6 @@ DE18623,HRAT,Ramhorst,Ramhorst,Üst,Betrieb,20200401
 DE60916,HRBB,Rabber,Rabber,NE-Bf,Betrieb,20081214
 DE18988,HRBG,Ronnenberg,Ronnenberg,Bf,Betrieb,20200401
 DE60917,HRBK,Radenbeck,Radenbeck,NE-Bf,Betrieb,20090401
-DE25803,HRBS,Hösseringen Räberspring,Räberspring,Üst,Betrieb,20260101
 DE25803,HRBS,Hösseringen Räberspring,Räberspring,Üst,Planung,20261101
 DE18994,HRDF,Rosdorf,Rosdorf,Bf,Betrieb,20201001
 DE18929,HRDK,Rodenkirchen (Oldb),Rodenkirchen/Old,Bf,Betrieb,20200401
@@ -7055,6 +7051,7 @@ DE18908,HRIN,Rinteln,Rinteln,Bf,Betrieb,20200401
 DE15984,HRIT,Laatzen Ritterkamp,Ritterkamp,Üst,Betrieb,20200401
 DE18834,HRK,Rheine KLV,Rheine KLV,vp-Awanst,Betrieb,20200401
 DE60920,HRKE,Recke,Recke,NE-Bf,Betrieb,20081214
+DE26110,HRKEX,Recke ESTW-Z,Recke ESTW-Z,BZ,Planung,20261201
 DE18612,HRLG,Rahling,Rahling,Bf,stillg.,20260901
 ,HRLZ,Reileifzen,Reileifzen,Slst,Betrieb,19990101
 DE60932,HRNN,Rinteln Nord,Rinteln Nord,NE-Bf,Betrieb,20081214
@@ -7108,7 +7105,6 @@ DE19810,HSDK,Soltendieck,Soltendieck,Hp,Betrieb,20200401
 DE19302,HSDL,Schandelah,Schandelah,Bf,Betrieb,20201001
 DE61630,HSEB,Sedelsberg,Sedelsberg,NE-Anst,Betrieb,20081214
 DE61887,HSEL,Sellingsloh,Sellingsloh,NE-Hp,Betrieb,20130904
-DE60986,HSEM,Stemmen,Stemmen,NE-Bf,Betrieb,20081214
 DE60986,HSEM,Stemmen,Stemmen,NE-Bf,Betrieb,20261101
 DE19674,HSEN,Sehnde,Sehnde,Bf,Betrieb,20200401
 DE20128,HSF,Sülfeld,Sülfeld,Abzw,Betrieb,20201001
@@ -7486,7 +7482,6 @@ DE10577,HZWI,Bad Zwischenahn,Bad Zwischenahn,Bf,Betrieb,20200401
 ,IAPB,Hamburg Poppenbüttel                (GW),Poppenbüttel,GW,Betrieb,20201001
 ,IAPBT,Hamburg Poppenbüttel                (TS),Poppenbüttel,TS,Betrieb,20201001
 ,IAPP,Hamburg Waschanlage Poppenbüttel   (ST),Poppenbüttel W,ST,Betrieb,20201001
-,IARB,Hamburg Reinbek                     (TS),Reinbek,TS,Betrieb,20201001
 ,IARB,Hamburg Reinbek                     (TS),Reinbek,TS,Betrieb,20261101
 ,IARI,Hamburg Rissen                      (GW),Rissen,GW,Betrieb,20201001
 ,IARIT,Hamburg Rissen                      (TS),Rissen,TS,Betrieb,20201001
@@ -8635,16 +8630,20 @@ DE10577,HZWI,Bad Zwischenahn,Bad Zwischenahn,Bf,Betrieb,20200401
 ,IWTWM,Thurow (Meckl) Schutzstrecke,Thurow (Meckl) S,Schstr,Betrieb,20250101
 ,IWW,Wittenberge                         (Uw),Wittenberge,dUw,Betrieb,20201001
 ,IWWAZ,Warlitz Schutzstrecke,Warlitz Schstr,Schstr,Betrieb,20201001
-,IWWU,Wittenberge                        (Urw),Wittenberge,Uw,Planung,20250501
 ,IWWU,Wittenberge                         (Uw),Wittenberge,Uw,Planung,20261101
 ,IWZR,Zernitz                           (Fwst),Zernitz,Fwst,Betrieb,20201001
 ,IXARI,Riedau                              (Uw),Riedau,Uw,Betrieb,20080101
 ,IXBA,Basel Abrechnungsgrenze,Basel,Est,Betrieb,20240609
+,IXBA,Basel Abrechnungsgrenze,Basel,EST-E,Betrieb,20261201
 ,IXBG,Bietingen Abrechnungsgrenze,Bietingen,Est,Betrieb,20240609
+,IXBG,Bietingen Abrechnungsgrenze,Bietingen,EST-E,Betrieb,20261201
 ,IXBHE,Hergenrath                          (Sp),Hergenrath,Sp,Betrieb,20201001
 ,IXEL,Elten Abrechnungsgrenze,Elten,Est,Betrieb,20240609
+,IXEL,Elten Abrechnungsgrenze,Elten,EST-E,Betrieb,20261201
 ,IXKO,Konstanz Abrechnungsgrenze,Konstanz,Est,Betrieb,20240609
+,IXKO,Konstanz Abrechnungsgrenze,Konstanz,EST-E,Betrieb,20261201
 ,IXLR,Lörrach Abrechnungsgrenze,Lörrach,Est,Betrieb,20240609
+,IXLR,Lörrach Abrechnungsgrenze,Lörrach,EST-E,Betrieb,20261201
 ,IXNBA,Babberich                         (Fwst),Babberich Fwst,Fwst,Betrieb,20160628
 ,IXNBB,Babberich                          (Gsp),Babberich,GSp,Betrieb,20080101
 ,IXNVL,Venlo SwA,Venlo,Sp,Betrieb,20201001
@@ -8965,6 +8964,7 @@ DE13481,KFRI,Frimmersdorf,Frimmersdorf,Hp,Betrieb,20201001
 DE13474,KFWH,Friedrich-Wilhelms-Hütte,F-W-Hütte,Bft,Betrieb,20201001
 DE13935,KG,Gremberg,Gremberg,Bf,Betrieb,20200401
 ,KG  1,Gremberg                            (Bh),Gremberg,CEst,Betrieb,20160401
+,KG  1,Gremberg                            (Bh),Gremberg,CAstP,Betrieb,20270101
 DE13939,KG  A,Gremberg Bn ehem,Gremberg Bn ehem,Bft,Betrieb,20170307
 DE13940,KG  C,Gremberg Bs,Gremberg Bs,Bft,Betrieb,20081214
 DE13947,KG  F,Gremberg Rnw,Gremberg Rnw,Bft,Betrieb,20081214
@@ -9244,6 +9244,7 @@ DE15847,KKOH,Kottenheim,Kottenheim,Hp,Betrieb,20081214
 DE15833,KKOI,Korschenbroich,Korschenbroich,Bf,Betrieb,20201001
 DE15658,KKOL,Koblenz-Lützel,Ko-Lützel,Bf,Betrieb,20201201
 ,KKOL1,Koblenz-Lützel                     (Est),Koblenz-Lützel,CEst,Betrieb,20201201
+,KKOL1,Koblenz-Lützel                     (Est),Koblenz-Lützel,CAstP,Betrieb,20270101
 ,KKOLA,Koblenz Lützel Abstellbahnhof,Ko-Lü Abstellbf,Museum,Betrieb,20210501
 ,KKOLB,Koblenz-Lützel Balduinbrücke,KO-Lützel Baldui,Bush,Betrieb,20190627
 DE15659,KKOLM,Koblenz-Lützel Mitte,Ko-Lützel Mitte,Bft,Betrieb,20081214
@@ -10539,6 +10540,7 @@ DE16242,LLWP,Leipzig Wilhelm-Leuschner-Platz,W-Leuschner-Pl,Bft,Betrieb,20200401
 ,LLWPH,Leipzig Härtelstraße,Leipzig Härtelst,Bush,,20230623
 ,LLWPR,Leipzig Roßplatz,Leipzig Roßplatz,Bush,Betrieb,20200220
 DE16328,LLWS,Leuna Werke Süd,Leuna Werke Süd,Hp,Betrieb,20200401
+DE16328,LLWS,Leuna Werke,Leuna Werke,Hp,Betrieb,20271212
 DE24764,LLWX,Leipzig-Wahren                      (UZ),L-Wahren      UZ,BZ,Betrieb,20200401
 DE16256,LLWZ,Leipzig-Liebertwolkwitz,L-Liebertwolkwit,Bf,Betrieb,20081214
 ,LLWZR,Leipzig Schwarzes Ross,Lpz Schwarz Ross,Bush,Betrieb,20250313
@@ -10708,7 +10710,6 @@ DE17492,LNX,Neuburxdorf,Neuburxdorf,Bf,Betrieb,20200401
 DE18148,LO,Oschersleben (Bode),Oschersleben,Bf,Betrieb,20201001
 DE18166,LOB,Osterburg,Osterburg,Bf,Betrieb,20200401
 DE18033,LOBH,Obhausen,Obhausen,Hp,a.B.,20050101
-DE18027,LOBN,Oberwerschen,Oberwerschen,Bf,a.B.,20200401
 DE18027,LOBN,Oberwerschen,Oberwerschen,Bf,stillg.,20261101
 DE18047,LOE,Oebisfelde,Oebisfelde,Bf,Betrieb,20081214
 DE18054,LOEH,Oehna,Oehna,Bf,Betrieb,20201001
@@ -11772,6 +11773,7 @@ DE25439,MMON,Marktoberdorf Nord,Marktobd Nord,Hp,Betrieb,20251214
 DE16828,MMOS,Marktoberdorf Schule,Marktobd Schule,Hp,Betrieb,20201001
 DE17234,MMP,München Marienplatz,Mü Marienplatz,Hp,Betrieb,20201001
 DE25402,MMPA,München Paosostraße,München Paosostr,Üst,Planung,20221115
+DE25402,MMPA,München Paosostraße,München Paosostr,Üst,Betrieb,20270411
 DE16987,MMR,Mering,Mering,Bf,Betrieb,20200401
 DE60838,MMRI,Moosrain,Moosrain,Hp,Betrieb,20260101
 DE16788,MMRN,Maria Rain,Maria Rain,Hp,Betrieb,20201001
@@ -11851,7 +11853,6 @@ DE17902,MODU,Oberaudorf                         (Üst),Oberaudorf Üst,Üst,Betr
 DE18065,MOET,Oettingen (Bay),Oettingen (Bay),NE-Hp Anst,Betrieb,20241101
 DE18013,MOF,Oberstdorf,Oberstdorf,Bf,Betrieb,20201001
 DE18090,MOFF,Offingen,Offingen,Hp Awanst,Betrieb,20200401
-DE26001,MOFQ,Muenchen Ost Fernbahn iBS,Mü Ost Fernb iBS,BZ,Planung,20260401
 DE26001,MOFQ,Muenchen Ost Fernbahn iBS,Mü Ost Fernb iBS,BZ,Betrieb,20261101
 DE24756,MOFX,München Ost Fernbahn ESTW-UZ,Mü Ost F ESTW-UZ,BZ,Planung,20201001
 DE17929,MOGB,Obergriesbach,Obergriesbach,Hp,Betrieb,20081214
@@ -12016,8 +12017,7 @@ DE19206,MSAL,Sallach,Sallach,Hp,Betrieb,20081214
 DE19951,MSAU,Steinebach Üst,Steinebach Üst,Üst,Planung,20200401
 DE16822,MSB,Markt Schwaben,Markt Schwaben,Bf,Betrieb,20201001
 DE19675,MSBD,Seiboldsdorf,Seiboldsdorf,Hp,Betrieb,20250906
-DE20146,MSBH,Sulzbach (Inn),Sulzbach (Inn),Bf,Betrieb,20250906
-DE20146,MSBH,Sulzbach (Inn),Sulzbach (Inn),Hp,Betrieb,20261213
+DE20146,MSBH,Sulzbach (Inn),Sulzbach (Inn),Hp,Betrieb,20261113
 DE19753,MSBI,Simbach (Inn),Simbach (Inn),Bf,Betrieb,20250906
 ,MSBQ,Markt Schwaben Steuerzentrale,Markt Schwab DSZ,DSZ,Planung,20260614
 ,MSBR,Seebruck,Seebruck,Slst,Betrieb,19990101
@@ -12891,6 +12891,7 @@ DE18250,NPK,Pankofen,Pankofen,Hp,Betrieb,20081214
 DE18408,NPL,Plattling,Plattling,Bf,Betrieb,20200401
 DE18417,NPLF,Pleinfeld,Pleinfeld,Bf,Betrieb,20200801
 DE18418,NPLG,Pleinting,Pleinting,Awanst,Betrieb,20200401
+DE62382,NPLI,Infrapark Plattling,Infra Plattling,NE-Bf,Betrieb,20261101
 DE25874,NPLN,Plattling Nord,Plattling Nord,Bft,Planung,20251001
 DE25874,NPLN,Plattling Nord,Plattling Nord,Bft,Betrieb,20320613
 DE25850,NPLOX,Plattling Ost ESTW-Z,Plattling O ESTW,BZ,Planung,20250801
@@ -13033,6 +13034,7 @@ DE19656,NSHF,Seehof,Seehof,Bf,Betrieb,20201001
 DE14971,NSHO,Hof Hbf Stadt 1,Hof Hbf Stadt 1,Awanst,Betrieb,20201001
 DE19755,NSHU,Simmelsdorf-Hüttenbach,Simmelsd-Hütten,Hp,Betrieb,20081214
 DE19296,NSI,Schalding,Schalding,Bf,Betrieb,20200401
+DE62383,NSIA,Schalding Hafen,Schalding Hafen,NE-Bf,Betrieb,20261101
 DE19778,NSIH,Sinzing,Sinzing,Hp,Betrieb,20200401
 DE19779,NSIN,Sinzing (b Regensburg),Sinzing/Regensbg,Bf,Betrieb,20200401
 DE19736,NSIS,Siemau-Scherneck,Siemau-Scherneck,Anst,a.B.,20201001
@@ -13943,6 +13945,7 @@ DE10822,RBE,Beringen Bad Bf,Beringen Bad Bf,Bf,Betrieb,20200401
 DE10823,RBEF,Beringerfeld,Beringerfeld,Hp,Betrieb,20200401
 DE10399,RBEL,Bad Bellingen,Bad Bellingen,Hp,Betrieb,20200401
 DE11446,RBER,Böhringen-Rickelshausen,Böhringen-Rick,Hp,Betrieb,20200401
+DE26107,RBES,Bietigheim (Baden) Süd,Bietighm(Baden)S,Hp,Planung,20261201
 DE11196,RBEU,Beuggen,Beuggen,Hp,Betrieb,20200401
 DE10659,RBG,Basel Bad Gbf,Basel Bad Gbf,Bf,stillg.,20251001
 DE61221,RBGB,Berghausen (Baden),Berghs (Baden),NE-Hp,Betrieb,20081214
@@ -14390,7 +14393,7 @@ DE62063,RKBPU,Karlsruhe Kronenplatz (U),Kar Kronenpl (U),NE-Hp,Betrieb,20211213
 DE62090,RKBR,Karlsruhe Barbarossaplatz,Kar Barbarossa,NE-Hp,Betrieb,20220612
 DE15554,RKBV,Kirschbaumwasen,Kirschbaumwasen,vp-Hp,Betrieb,20081219
 DE62228,RKBWA,Karlsruhe Bannwaldallee,Kar Bannwaldalle,NE-Hp,Betrieb,20250401
-DE62381,RKCS,Krauchenwies Strandbad,K'wies Strandbad,NE-Hp,Betrieb,20261101
+DE62381,RKCS,Krauchenwies Strandbad,K'wies Strandbad,NE-Hp,Betrieb,20261111
 DE15359,RKD,Kandel,Kandel,Bf,Betrieb,20081214
 DE61854,RKDG,Karlsruhe Gottesauer Platz,Ka Gottesauer Pl,NE-Hp,Betrieb,20240901
 DE62229,RKDOR,Karlsruhe Dornröschenweg,Kar Dornröschenw,NE-Bf,Betrieb,20250401
@@ -14517,6 +14520,8 @@ DE62122,RKNEW,Karlsruhe-Neureut Welschneureuter Straße,Ka-Neureut Wel,NE-Hp,Bet
 DE25391,RKNH,Kenzingen-Hecklingen,Hecklingen (Bd),Abzw,Planung,20221101
 DE26044,RKNN,Kenzingen Hp,Kenzingen Hp,Hp,Planung,20260801
 DE62263,RKNRH,Karlsruhe Neureut-Heide,Kar Neureut-Heid,NE-Bf,Betrieb,20250401
+DE26113,RKNS,Kenzingen Süd Abzw,Kenzingen Süd,Abzw,Planung,20261201
+DE26113,RKNS,Kenzingen Süd Abzw,Kenzingen Süd,Abzw,Betrieb,20360101
 DE62264,RKNUS,Karlsruhe Nussbaumweg,Kar Nussbaumweg,NE-Hp,Betrieb,20250401
 DE15797,RKO,Konstanz,Konstanz,Bf,Betrieb,20200401
 DE15774,RKOE,Köndringen,Köndringen,Hp Üst,Betrieb,20200401
@@ -16390,7 +16395,6 @@ DE17888,TNUG,Nürtingen DB/WEG,Nürtingen DB/WEG,Gp,Betrieb,20200401
 DE61479,TNUV,Nürtingen Vorstadt,Nürtingen Vorst,NE-Hp,Betrieb,20090401
 DE20081,TNW,Stuttgart Neuwirtshaus (Porscheplatz),Neuwirtshaus,Hp,Betrieb,20200401
 DE17530,TNX,Neufra (b Rottweil),Neufra b Rottw,Bf,Betrieb,20200401
-DE17427,TNY,Neckarhausen (b Horb),Neckarhsn b Horb,Bf,Betrieb,20200401
 DE17427,TNY,Neckarhausen (b Horb),Neckarhsn b Horb,Üst,Betrieb,20261101
 DE18168,TO,Osterburken,Osterburken,Bf,Betrieb,20200401
 DE17897,TOAI,Oberaichen,Oberaichen,Hp,Betrieb,20200401
@@ -17627,6 +17631,7 @@ DE21470,UZU,Zeulenroda unt Bf,Zeulenroda u Bf,Bf,Betrieb,20081214
 ,VWWI,Wismar TA,Wismar TA,Tank,Betrieb,20120801
 DE10236,WA,Angermünde,Angermünde,Bf,Betrieb,20201001
 ,WA  1,Angermünde                           Est,Angermünde   Est,CEst,Betrieb,20230801
+,WA  1,Angermünde                           Est,Angermünde   Est,CAstP,Betrieb,20270101
 DE19645,WAB,Seebad Ahlbeck,Seebad Ahlbeck,Bf,Betrieb,20081214
 ,WAB B,Seebad Ahlbeck Bahnhof,Seebad Ahlbeck B,Bush,Betrieb,20161014
 DE10050,WABG,Ahlbeck Grenze,Ahlbeck Grenze,Hp,Betrieb,20081214
@@ -18571,7 +18576,6 @@ DE20629,WVOG,Vogelsang (Kr Oberhavel),Vogelsang,Bf,Betrieb,20221211
 DE20653,WVR,Vollrathsruhe,Vollrathsruhe,Bf,Betrieb,20200401
 DE20605,WVZ,Vietznitz,Vietznitz,Üst,Betrieb,20251201
 DE21227,WW,Wittenberge,Wittenberge,Bf,Betrieb,20201001
-DE62146,WW  I,Wittenberge Industriehafen,WW Ind-Hafen,NE-Bft,Betrieb,20240101
 DE62146,WW  I,Wittenberge Industriehafen,WW Ind-Hafen,NE-Bft,a.B.,20261101
 DE21228,WW  N,Wittenberge Nord,Wittenberge Nord,Bft,Betrieb,20201001
 DE20740,WWA,Wallmow,Wallmow,Hp,stillg.,20260901
@@ -18718,6 +18722,7 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XABMF,Bruck an der Mur Fbf,Bruck(Mur)Fbf,Bf,,19990101
 ,XABO,Bischofshofen,Bischofshofen,Bf,,19990101
 ,XABR,Braunau am Inn,Braunau a Inn,Bf,,19990101
+,XABRW,Abzww Str 26101 (in Bru),Abzww Str 26101,Abzw,Betrieb,20261201
 ,XABS,Böckstein,Böckstein,Bf,,19990101
 ,XABT,Brixen im Thale,Brixen im Thale,Bf,,19990101
 ,XABU,Hallein Burgfried,Burgfried,Hp,,20180610
@@ -18847,6 +18852,7 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XALA,Langen am Arlberg,Langen a.Arlberg,Bf,,19990101
 ,XALAA,Laa an der Thaya,Laa a d Thaya,Bf,,20070213
 ,XALAH,Lauterach,Lauterach,Bf,,20020810
+,XALAN,Abzww Lauterach Nord (in Wo),Abzww Lau No,Abzw,Betrieb,20261201
 ,XALB,Lambach,Lambach,Bf,,19990101
 ,XALC,Linz OMV Chemie,Linz OMV Chemie,Bf,,19990101
 ,XALD,Leoben-Donawitz,Leoben-Donawitz,Bf,,19990101
@@ -19927,7 +19933,6 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XDVS,Vidstrup,Vidstrup,Bf,,20040626
 ,XDVSJ,Viby Sjaelland,Viby Sjaelland,Bf,,20130901
 ,XDVY,Visby,Visby,Hp,Betrieb,20090130
-,XDXPG,Peberholm Grenze,Peberholm Grenze,Gp,Betrieb,20210215
 ,XDXPG,Peberholm Grenze,Peberholm Grenze,Gp,Betrieb,20261101
 ,XDYD,Ydby,Ydby,Hp,Betrieb,20090130
 ,XEAF,Archena-Fortuna,Archena-Fortuna,Bf,,20081201
@@ -20111,7 +20116,6 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XFCE,Cerbere,Cerbere,Bf,,19990101
 ,XFCEF,Castelnau-d'Estrétefonds - Poste 1,Castelnau-d'E P1,Bf,Betrieb,20260501
 ,XFCEN,Centron,Centron,Hp,Betrieb,20081214
-,XFCEP,CASTELNAU-D'ESTRÉTEFONDS - POSTE 1,CASTELNAU-D P1,Bf,Betrieb,20260416
 ,XFCER,Cernay (Haut-Rhin),Cernay Haut-Rhin,Bf,,20150901
 ,XFCEV,Cevins,Cevins,Bf,,20040807
 ,XFCF,Conflans-Jarny,Conflans-Jarny,Bf,,20070609
@@ -21150,7 +21154,6 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XIPW,Ponte Gardena / Waidbruck,P.Gardena/Waidbr,Bf,,19990101
 ,XIPZ,Piacenza,Piacenza,Bf,,19990101
 ,XIQVI,QUATTRO VILLE ZONA INDUSTRIALE,QUATTRO V Z I,Bf,Betrieb,20260416
-,XIQVZ,QUATTRO VILLE ZONA INDUSTRIALE,QUATTRO V.Z.I.,Bf,Betrieb,20260501
 ,XIR,Rho,Rho,Bf,,19990101
 ,XIRA,Rossano,Rossano,Bf,,19990101
 ,XIRAP,Rapallo,Rapallo,Bf,,19990101
@@ -21689,7 +21692,6 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XMRR,Rakosrendezö,Rakosrendezö,Bf,,20080617
 ,XMRT,Retszilas,Retszilas,Bf,,20081108
 ,XMRU,Rakospalota-Ujpest,Rakospalota-Ujp,Bf,,20081201
-,XMS,Sopron,Sopron,Bf,,19990101
 ,XMS,Sopron,Sopron,Bf,,20261101
 ,XMSA,Sap,Sap,Bf,,20081108
 ,XMSB,Szob,Szob,Bf,,19990101
@@ -21890,7 +21892,6 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XNNG,Nieuweschans Grens,Nieuweschans Gr,Gp,Betrieb,20260401
 ,XNNLD,Niederlande,Niederlande,Bf,Betrieb,20261001
 ,XNNM,Nijmegen,Nijmegen,Bf,,19990101
-,XNNS,Nieuwe Schans,Nieuwe Schans,Bf,Betrieb,20261021
 ,XNNS,Bad Nieuweschans,Bad Nieuweschans,Bf,Betrieb,20261101
 ,XNO,Oss,Oss,Bf,,20091006
 ,XNOD,Oldenzaal,Oldenzaal,Bf,,19990101
@@ -23179,7 +23180,6 @@ DE13915,WZWG,Gransee Ziegelwerke,Ziegelw Gransee,Awanst,a.B.,20200401
 ,XTHM,Hranice na Morave,Hranice n Morave,Bf,,20060802
 ,XTHMU,Hlubocky-Marianske Udoli,Hlubocky-Mar Ud,Bf,,20081115
 ,XTHN,Hnevice,Hnevice,Bf,,19990101
-,XTHNB,Hrensko nabrezi,Hrensko nabrezi,Bush,,20220512
 ,XTHO,Holoubkov,Holoubkov,Bf,,20071209
 ,XTHOL,Holedecek,Holedecek,Hp,,20210401
 ,XTHOP,Horni Police,Horni Police,Bf,Betrieb,20210401
